@@ -1,7 +1,8 @@
 # Index
 - [Home](https://github.com/plasmoapp/plasmo-voice/wiki)
 ### Setup
-- [How to install]()
+- [How to install Server]()
+- [How to install Client]()
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ]()
 

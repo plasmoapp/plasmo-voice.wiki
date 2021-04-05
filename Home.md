@@ -12,7 +12,7 @@ This is Plasmo Voice Wiki. Here you can find the Installation Guide, Commands, P
 - [GitHub](https://github.com/plasmoapp/plasmo-voice/)
 - [Wiki](https://github.com/plasmoapp/plasmo-voice/wiki/)
 
-## Downloads
+## Download
 Plasmo Voice Server is a Spigot plugin. Plasmo Voice Client is a Fabric mod. Mind the difference when installing Plasmo Voice.
 - [Plasmo Voice Server on Spigot](http://github.com/prism/Prism/releases)
 - [Plasmo Voice Client on CurseForge](http://github.com/prism/Prism/releases)

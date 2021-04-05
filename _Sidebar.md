@@ -2,7 +2,7 @@
 - [Home]()
 ### Setup
 - [How to install]()
-- [Commands & permissions]()
+- [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ]()
 
 ***

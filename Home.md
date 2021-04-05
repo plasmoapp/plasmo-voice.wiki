@@ -1,7 +1,7 @@
 This is Plasmo Voice Wiki. Here you can find the Installation Guide, Commands, Permissions, and FAQ. 
 
 ## Wiki Pages
-- [How To Install]()
+- [How to install]()
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ]()
 

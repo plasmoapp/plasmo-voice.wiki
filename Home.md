@@ -1,4 +1,3 @@
-# Home
 This is Plasmo Voice Wiki. Here you can find the Installation Guide, Commands, Permissions, and FAQ. 
 
 ## Wiki Pages

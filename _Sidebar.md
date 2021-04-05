@@ -1,6 +1,6 @@
 # Index
 - [Home]()
-### Setup
+## Setup
 - [How to install]()
 - [Commands & permissions]()
 - [Troubleshooting and FAQ]()

@@ -1,6 +1,6 @@
 1. Download and install [Fabric](https://fabricmc.net/)
 2. Download [Plasmo Voice Client]() and drop it into the `.minecraft/mods` folder
-3. Launch the game and enjoy the mod!
+3. Launch the game and enjoy the mod.
 
 ### Default key bindings
 

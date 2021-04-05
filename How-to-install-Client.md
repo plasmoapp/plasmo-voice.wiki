@@ -11,4 +11,4 @@ Push-to-talk button | `Left Alt`
 Priority Push-to-talk button | `none` 
 Mute your microphone | `M`
 
-Make sure to rebind the push-to-talk key to something you're used to. Also check out voice settings by pressing `V`. Go into the Audio tab and make sure you have the right devices selected. Test your mic by pressing the `Enable microphone testing` button.
+Make sure to rebind the push-to-talk key to something you're used to. Also, check out voice settings by pressing `V`. Go into the Audio tab and make sure you have the right devices selected. Test your mic by pressing the `Enable microphone testing` button.

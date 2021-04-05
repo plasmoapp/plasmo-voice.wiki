@@ -4,7 +4,7 @@ This is Plasmo Voice Wiki. Here you can find the Installation Guide, Commands, P
 - [How to install Server]()
 - [How to install Client]()
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
-- [Troubleshooting and FAQ]()
+- [Troubleshooting and FAQ](https://github.com/plasmoapp/plasmo-voice/wiki/Troubleshooting-&-FAQ)
 
 ## Links
 - [CurseForge]()

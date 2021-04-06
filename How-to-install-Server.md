@@ -10,7 +10,8 @@ If you see `[PlasmoVoice] Voice UDP server started on /ip:port` message in the c
 
 # Config
 
-```yml udp:
+```yml
+udp:
   ip: 0.0.0.0
   port: 60606
 
@@ -56,4 +57,5 @@ messages:
 
   help:
     mute: "Usage: /vmute <player> [duration in seconds, default is 0]"
-    unmute: "Usage: /vunmute <player> [duration in seconds, default is 0]"```
+    unmute: "Usage: /vunmute <player> [duration in seconds, default is 0]"
+```

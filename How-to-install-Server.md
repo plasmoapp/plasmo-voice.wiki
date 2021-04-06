@@ -58,4 +58,7 @@ messages:
   help:
     mute: "Usage: /vmute <player> [duration in seconds, default is 0]"
     unmute: "Usage: /vunmute <player> [duration in seconds, default is 0]"
+
+# do not touch
+config_version: 1.0.0
 ```

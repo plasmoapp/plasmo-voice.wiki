@@ -7,3 +7,6 @@ Command and aliases | Description | Permission | Default
 `/vreload` | Reload the plugin | `voice.reload` | op
 `/vreconnect` | Reconnect the client | `voice.reconnect` | true
 `/vlist` | Show the list of players with the mod installed | `voice.list` | true
+`none` | Allows user to speak | `voice.speak` | true
+`none` | Allows user to use voice activation | `voice.activation` | true
+`none` | Allows user to user priority speaking | `voice.priority` | op

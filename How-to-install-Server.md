@@ -4,7 +4,7 @@ Some server hosters require you to bind the voice chat to a specific IP address.
 
 # Installing
 
-Download [Plasmo Voice Server](), drop it into your `plugins` folder, and restart the server. 
+Download [Plasmo Voice Server](https://www.spigotmc.org/resources/plasmo-voice-server.91064/), drop it into your `plugins` folder, and restart the server. 
 
 If you see `[PlasmoVoice] Voice UDP server started on /ip:port` message in the console, then everything is fine and the voice chat should work.
 

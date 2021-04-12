@@ -10,3 +10,4 @@ Command and aliases | Description | Permission | Default
 `none` | Allows user to speak | `voice.speak` | true
 `none` | Allows user to use voice activation | `voice.activation` | true
 `none` | Allows user to user priority speaking | `voice.priority` | op
+`/vc priority-distance <number>` | Sets the priority distance | `none` | true

@@ -27,10 +27,9 @@ distances:
   - 8
   - 16
   - 24
-  - 32
 # Default voice distance
 # If 0 distance will be first element from distances
-default_distance: 0
+default_distance: 16
 
 # Max priority distance
 # 0 = infinite

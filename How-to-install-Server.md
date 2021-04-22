@@ -1,6 +1,6 @@
-Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. 
+Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. If you are using Minecraft-specific hosting, try setting it to the same port used by the Minecraft server. Standart port should work fine on VPS or Dedicated servers.
 
-Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure. Try it only if it doesn't work without it. 
+Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure, try it only if it doesn't work without it. 
 
 If you installing this plugin on Aternos, then check out this guide: https://support.aternos.org/hc/en-us/articles/360019336497-Installing-Voice-Chat-Mods
 

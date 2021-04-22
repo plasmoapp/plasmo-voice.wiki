@@ -5,7 +5,7 @@ Open voice chat settings (`V` by default), go to the Audio tab, and make sure yo
 Yes, we actually released Forge port already. Forge and Fabric client can work together because they work with one server that is on Spigot. If you want to download this mod for Forge, go to our CurseForge page, click on `Files` and choose the Forge version among recent files.
 
 ## I've found a bug / I have a suggestion / I need help
-Use [Github Issues](https://github.com/plasmoapp/plasmo-voice/issues) or contact me directly via [Telegram](t.me/kpids).
+Use [Github Issues](https://github.com/plasmoapp/plasmo-voice/issues) or contact me directly via [Telegram](https://t.me/kpids).
 
 ## I've installed the plugin on the server but it doesn't work
 Check the [How to Install Server](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-install-Server) guide and make sure you've read it. 

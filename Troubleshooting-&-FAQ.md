@@ -4,7 +4,7 @@ Open voice chat settings (`V` by default), go to the Audio tab, and make sure yo
 ## Is this mod available for Forge?
 Nope, but we are planning on making a client mod for Forge.
 
-## I've found a but / I have a suggestion / I need help
+## I've found a bug / I have a suggestion / I need help
 Use [Github Issues](https://github.com/plasmoapp/plasmo-voice/issues) or contact me directly via [Telegram](t.me/kpids).
 
 ## I've installed the plugin on the server but it doesn't work

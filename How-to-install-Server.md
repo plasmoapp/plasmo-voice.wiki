@@ -1,12 +1,18 @@
 Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. 
 
-Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure. 
+Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure. Try it only if it doesn't work without it. 
+
+If you installing this plugin on Aternos, then check out this guide: https://support.aternos.org/hc/en-us/articles/360019336497-Installing-Voice-Chat-Mods
+
+It was made for a different mod, but it works the same for Plasmo Voice. Basically, you need to set the voice chat port to the same port your server uses. 
 
 # Installing
 
 Download [Plasmo Voice Server](https://www.spigotmc.org/resources/plasmo-voice-server.91064/), drop it into your `plugins` folder, and restart the server. 
 
 If you see `[PlasmoVoice] Voice UDP server started on /ip:port` message in the console, then everything is fine and the voice chat should work.
+
+If after a while connection disappears, that probably means that your port is already in use, try changing it. 
 
 # Config
 

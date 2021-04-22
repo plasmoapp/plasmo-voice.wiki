@@ -1,5 +1,7 @@
 Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. If you are using Minecraft-specific hosting, try setting it to the same port used by the Minecraft server. Standart port should work fine on VPS or Dedicated servers.
 
+Also be aware that you need to have `UDP` port open for voice chat to work. It's different from `TCP` ports, that are used by Minecraft servers. 
+
 Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure, try it only if it doesn't work without it. 
 
 If you installing this plugin on Aternos, then check out this guide: https://support.aternos.org/hc/en-us/articles/360019336497-Installing-Voice-Chat-Mods
@@ -12,7 +14,7 @@ Download [Plasmo Voice Server](https://www.spigotmc.org/resources/plasmo-voice-s
 
 If you see `[PlasmoVoice] Voice UDP server started on /ip:port` message in the console, then everything is fine and the voice chat should work.
 
-If after a while connection disappears, that probably means that your port is already occupied, or you need to bind a specific IP address. Try binding IP address and changing the port to the same one used by your Minecraft server. If none of this helps, then try asking your hosting provider for help.
+If after a while connection disappears, that probably means that your port is already occupied, or you need to bind a specific IP address. Try binding IP address and changing the port to the same one used by your Minecraft server. If none of this helps, then ask your hosting provider for help.
 
 # Config
 

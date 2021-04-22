@@ -9,5 +9,5 @@ Command and aliases | Description | Permission | Default
 `/vlist` | Show the list of players with the mod installed | `voice.list` | true
 `none` | Allows user to speak | `voice.speak` | true
 `none` | Allows user to use voice activation | `voice.activation` | true
-`none` | Allows user to user priority speaking | `voice.priority` | op
+`none` | Allows user to use priority speaking | `voice.priority` | op
 `/vc priority-distance <number>` | Sets the priority distance | `none` | true

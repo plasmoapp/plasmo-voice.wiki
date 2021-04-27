@@ -14,7 +14,7 @@ Download [Plasmo Voice Server](https://www.spigotmc.org/resources/plasmo-voice-s
 
 If you see `[PlasmoVoice] Voice UDP server started on /ip:port` message in the console, then everything is fine and the voice chat should work.
 
-If after a while connection disappears, that probably means that your port is already occupied, or you need to bind a specific IP address. Try binding IP address and changing the port to the same one used by your Minecraft server. If none of this helps, then ask your hosting provider for help.
+If after a while connection disappears, that probably means that the port is already occupied, or you need to bind a specific IP address. Try specifying IP address of your server in the config and/or changing the port to the same one used by your Minecraft server. If none of this helps, then ask your hosting provider for help.
 
 # Config
 

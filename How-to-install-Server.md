@@ -1,6 +1,6 @@
 Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. If you are using Minecraft-specific hosting, try setting it to the same port used by the Minecraft server. Standart port should work fine on VPS or Dedicated servers.
 
-Also be aware that you need to have `UDP` port open for voice chat to work. It's different from `TCP` ports, that are used by Minecraft servers. Plasmo Voice wont work on your server if you are using TCPShield or similar proxy for DDOS protection, because all the UDP ports are closed. It works fine on servers with DDOS protection though, like OVH Game that we are using. If that is the case for you, then you can install Plasmo Voice on separate server and setup a proxy with NGINX. Guide coming soon.
+Also be aware that you need to have `UDP` port open for voice chat to work. It's different from `TCP` ports, that are used by Minecraft servers. Plasmo Voice wont work on your server if you are using TCPShield or similar proxy for DDOS protection, because all the UDP ports are closed. It works fine on servers with DDOS protection though, like OVH Game that we are using. 
 
 Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure, try it only if it doesn't work without it. 
 

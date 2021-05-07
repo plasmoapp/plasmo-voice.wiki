@@ -81,5 +81,5 @@ messages:
     unmute: "Usage: /vunmute <player>"
 
 # do not touch
-config_version: 1.0.0
+config_version: 1.0.1
 ```

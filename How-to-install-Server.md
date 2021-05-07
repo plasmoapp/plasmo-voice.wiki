@@ -1,6 +1,9 @@
-Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change in config if you want to. If you are using Minecraft-specific hosting, try setting it to the same port used by the Minecraft server. Standart port should work fine on VPS or Dedicated servers.
+Before installing the plugin, make sure your voice chat port is open. It's `60606 UDP` by default, but you can change it in config if you want to. If you are using Minecraft-specific hosting, try setting it to the same port used by the Minecraft server. The Standart port should work fine on VPS or Dedicated servers.
 
-Also be aware that you need to have `UDP` port open for voice chat to work. It's different from `TCP` ports, that are used by Minecraft servers. Plasmo Voice wont work on your server if you are using TCPShield or similar proxy for DDOS protection, because all the UDP ports are closed. It works fine on servers with DDOS protection though, like OVH Game that we are using. 
+Also, be aware that you need to have the `UDP` port open for voice chat to work. It's different from `TCP` ports, that are used by Minecraft servers. Plasmo Voice won't work on your server if you are using TCPShield or a similar proxy for DDOS protection because all the UDP ports are closed. It works fine on servers with DDOS protection though, like OVH Game that we are using. 
+
+Plasmo Voice works on Bungee, Waterfall, or Velocity, you just need to install it on the backend servers with different UDP ports for each one of them. However, if you are using Bungee to hide the IP, you shouldn't use Plasmo Voice, because it will expose the IP of the backend servers. In that case, you can set up a separate proxy for Plasmo Voice on a different server. Check out this guide: [https://github.com/plasmoapp/plasmo-voice/wiki/How-to-Setup-Proxy](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-Setup-Proxy)
+
 
 Some server hosters require you to bind the voice chat to a specific IP address. You can do that by changing `ip` in the config. Don't touch it if you're not sure, try it only if it doesn't work without it. 
 

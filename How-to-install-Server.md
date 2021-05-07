@@ -54,7 +54,7 @@ disable_voice_activation: false
 
 messages:
   prefix: "&6[Plasmo Voice]&7"
-  list: "Clients ({count}): {players}"
+  list: "Clients ({count}/{online_players}): {players}"
   player_not_found: "Player not found"
   muted: "%s muted"
   not_muted: "%s not muted"

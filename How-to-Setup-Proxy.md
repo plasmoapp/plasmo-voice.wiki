@@ -1,4 +1,6 @@
-This is not a guide on how to install voice chat on Bungee, Waterfall of Velocity. If you are using one of those, you just need to install Plasmo Voice in each of the backend servers. This guide is on how to use a different server as a proxy if you want to hide IP of your Minecraft server, or if you are using TCP Shield or a similar service for DDOS protection. This way players will connect to the voice chat through the proxy server and they won't be able to leak the IP of your server. 
+This is not a guide on how to install voice chat on Bungee, Waterfall of Velocity. If you are using one of those, you just need to install Plasmo Voice in each of the backend servers. 
+
+This guide is on how to use a different server as a proxy if you want to hide IP of your Minecraft server, or if you are using TCP Shield or a similar service for DDOS protection. This way players will connect to the voice chat through the proxy server and they won't be able to leak the IP of your server. 
 
 You need a proxy server with the ability to forward UDP ports. In this case, we will be using `Nginx` with the module `stream`.
 

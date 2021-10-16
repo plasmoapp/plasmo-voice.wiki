@@ -7,4 +7,7 @@
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ](https://github.com/plasmoapp/plasmo-voice/wiki/Troubleshooting-&-FAQ)
 
+### API
+
+- [How to use API](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-use-API)
 ***

@@ -1,5 +1,5 @@
 1. Download and install [Fabric](https://fabricmc.net/) or [Forge](http://files.minecraftforge.net/)
-2. Download [Plasmo Voice Client](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice-client) and drop it into the `.minecraft/mods` folder.
+2. Download [Plasmo Voice Client](https://modrinth.com/mod/plasmo-voice) and drop it into the `.minecraft/mods` folder.
 You are downloading the Fabric version by default. If you want to use Forge, click on *Files* and choose Forge version. 
 3. Launch the game and enjoy the mod.
 

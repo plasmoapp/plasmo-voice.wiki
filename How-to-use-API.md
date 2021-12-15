@@ -12,8 +12,8 @@
     <dependencies>
         <dependency>
             <groupId>su.plo.voice</groupId>
-            <artifactId>server</artifactId>
-            <version>1.0.7</version>
+            <artifactId>spigot</artifactId>
+            <version>1.0.9</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

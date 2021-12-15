@@ -38,7 +38,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("su.plo.voice:server:1.0.7")
+    compileOnly("su.plo.voice:spigot:1.0.9")
 }
 ```
 

@@ -6,16 +6,17 @@ This is Plasmo Voice Wiki. Here you can find the Installation Guide, Commands, P
 - [How to Setup Proxy](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-Setup-Proxy)
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ](https://github.com/plasmoapp/plasmo-voice/wiki/Troubleshooting-&-FAQ)
+- [PlaceholderAPI](https://github.com/plasmoapp/plasmo-voice/wiki/PlaceholderAPI)
 
 ## Links
-- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice-client)
+- [Modrinth](https://modrinth.com/mod/plasmo-voice)
 - [Spigot](https://www.spigotmc.org/resources/plasmo-voice-server.91064/)
 - [GitHub](https://github.com/plasmoapp/plasmo-voice/)
 - [Wiki](https://github.com/plasmoapp/plasmo-voice/wiki/)
 - [Discord](https://discord.gg/uueEqzwCJJ)
 
 ## Download
-Plasmo Voice Server is a Spigot plugin. Plasmo Voice Client is a Fabric mod. Mind the difference when installing Plasmo Voice.
+
 - [Plasmo Voice Server on Spigot](https://www.spigotmc.org/resources/plasmo-voice-server.91064/)
-- [Plasmo Voice Client on CurseForge](https://www.curseforge.com/minecraft/mc-mods/plasmo-voice-client)
-- [Releases](https://github.com/plasmoapp/plasmo-voice/releases)
+- [Plasmo Voice on Modrinth](https://modrinth.com/mod/plasmo-voice)
+- [Releases](https://github.com/plasmoapp/plasmo-voice/releases/)

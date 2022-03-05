@@ -6,6 +6,7 @@
 - [How to Setup Proxy](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-Setup-Proxy)
 - [Commands & permissions](https://github.com/plasmoapp/plasmo-voice/wiki/Commands-&-permissions)
 - [Troubleshooting and FAQ](https://github.com/plasmoapp/plasmo-voice/wiki/Troubleshooting-&-FAQ)
+- [PlaceholderAPI](https://github.com/plasmoapp/plasmo-voice/wiki/PlaceholderAPI)
 
 ### API
 

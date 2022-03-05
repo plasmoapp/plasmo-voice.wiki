@@ -1,4 +1,4 @@
-# PlaceHolderAPI support
+# PlaceholderAPI support
 
 [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) is a plugin for Spigot servers that allows server owners to display information from various plugins with a uniform format. 
 

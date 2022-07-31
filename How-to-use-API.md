@@ -13,7 +13,7 @@
         <dependency>
             <groupId>su.plo.voice</groupId>
             <artifactId>spigot</artifactId>
-            <version>1.0.9</version>
+            <version>1.0.11</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -26,7 +26,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'su.plo.voice:spigot:1.0.9'
+    compileOnly 'su.plo.voice:spigot:1.0.11'
 }
 ```
 ### Kotlin DSL
@@ -38,7 +38,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("su.plo.voice:spigot:1.0.9")
+    compileOnly("su.plo.voice:spigot:1.0.11")
 }
 ```
 

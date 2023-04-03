@@ -1,3 +1,10 @@
+# This wiki is deprecated
+This wiki contains information on Plasmo Voice version 1xx which is deprecated now. 
+
+For new wiki visit: https://plasmovoice.com
+
+
+
 ## Wiki Pages
 - [How to install Server](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-install-Server)
 - [How to install Client](https://github.com/plasmoapp/plasmo-voice/wiki/How-to-install-Client)
